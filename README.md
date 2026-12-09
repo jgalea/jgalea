@@ -102,11 +102,11 @@
 ## Latest Blog Posts
 
 <!-- BLOG-POST-LIST:START -->
+- [Provably Fair Checker: Verify Crypto Casino Dice and Limbo Bets](https://jeangalea.com/provably-fair-checker/)
+- [Crypto Casino Bonus Calculator: What a Bonus Costs to Clear](https://jeangalea.com/casino-bonus-calculator/)
+- [Winbolt Review: 25% Cashback With No Wagering, ID Rules and License](https://jeangalea.com/winbolt-review/)
 - [BitStarz Review: Up to 5 BTC + 180 Free Spins](https://jeangalea.com/bitstarz-review/)
 - [When Building Gets Cheap, Spotting Is the Skill That’s Left](https://jeangalea.com/spotting-business-opportunities/)
-- [Is Portugal’s Housing Market a Bubble? What the 2026 Data Shows](https://jeangalea.com/portugal-housing-bubble-2026/)
-- [Home Electrical Wiring in Europe: Books, Local Rules and a YouTube Playlist](https://jeangalea.com/home-electrical-wiring-europe/)
-- [Europe and America Are Learning to Hate the People Who Build Things](https://jeangalea.com/anti-builder-culture/)
 <!-- BLOG-POST-LIST:END -->
 
 ## Connect
