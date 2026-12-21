@@ -72,25 +72,6 @@ Parent-portal tools: read your kids' school info from the terminal, or hand it t
 - [claude-statusline](https://github.com/jgalea/claude-statusline) - zero-dependency status line for Claude Code, one bash file
 - [cctrim](https://github.com/jgalea/cctrim) - find out why Claude Code burns through your usage: long sessions, runaway subagents, fixed overhead
 
-## WordPress plugins
-
-- [sigil-2fa](https://github.com/jgalea/sigil-2fa) - two-factor auth for WordPress: passkeys, authenticator apps, backup codes ([on WordPress.org](https://wordpress.org/plugins/sigil-2fa/))
-- [switchyard-crm](https://github.com/jgalea/switchyard-crm) - connect WordPress to 10 CRMs: sync users, purchases and form entries, gate content by tag ([on WordPress.org](https://wordpress.org/plugins/switchyard-crm/))
-- [conversion-relay](https://github.com/jgalea/conversion-relay) - no-code bridge from plugin events to analytics and ad platforms ([on WordPress.org](https://wordpress.org/plugins/conversion-relay/))
-- [katina-link-manager](https://github.com/jgalea/katina-link-manager) - affiliate link cloaking, redirects and click tracking ([on WordPress.org](https://wordpress.org/plugins/katina-link-manager/))
-- [batchpilot](https://github.com/jgalea/batchpilot) - bulk operations for WordPress and WooCommerce, for humans and AI agents ([on WordPress.org](https://wordpress.org/plugins/batchpilot/))
-- [verdix-reviews](https://github.com/jgalea/verdix-reviews) - review boxes with JSON-LD star ratings and pros/cons ([on WordPress.org](https://wordpress.org/plugins/verdix-reviews/))
-- [swapline](https://github.com/jgalea/swapline) - search and replace with serialized data handling, backups and safe imports ([on WordPress.org](https://wordpress.org/plugins/swapline/))
-- [scheduled-content-dashboard](https://github.com/jgalea/scheduled-content-dashboard) - visual dashboard for scheduled posts ([on WordPress.org](https://wordpress.org/plugins/scheduled-content-dashboard/))
-- [shake-connect](https://github.com/jgalea/shake-connect) - site-side connector for the WPShake maintenance dashboard ([on WordPress.org](https://wordpress.org/plugins/shake-connect/))
-- [omniport](https://github.com/jgalea/omniport) - import CSV, Excel, XML and JSON into WordPress, kept in sync on every re-run
-- [corinthian-admin-column-manager](https://github.com/jgalea/corinthian-admin-column-manager) - choose, order, resize and sort the columns on every admin list screen
-- [role-gatekeeper](https://github.com/jgalea/role-gatekeeper) - roles, capabilities, content access and admin restrictions in one free plugin
-- [vatright](https://github.com/jgalea/vatright) - Vatline: EU VAT and OSS for WooCommerce, with VAT number validation and reverse charge
-- [eu-vat-handling-for-edd](https://github.com/jgalea/eu-vat-handling-for-edd) - EU VAT handling for Easy Digital Downloads
-- [contact-form-7-mailchimp](https://github.com/jgalea/contact-form-7-mailchimp) - Contact Form 7 to Mailchimp
-- Pro add-ons: [BatchPilot PRO](https://github.com/jgalea/batchpilot-pro), [Corinthian PRO](https://github.com/jgalea/corinthian-pro), [Katina PRO](https://github.com/jgalea/katina-link-manager-pro), [Scheduled Content Dashboard PRO](https://github.com/jgalea/scheduled-content-dashboard-pro), [Sigil PRO](https://github.com/jgalea/sigil-2fa-pro), [Switchyard CRM PRO](https://github.com/jgalea/switchyard-crm-pro), [Verdix Reviews PRO](https://github.com/jgalea/verdix-reviews-pro)
-
 ## Shopping & delivery CLIs
 
 - [souk](https://github.com/jgalea/souk) - audit Amazon listings for fake and AI-written reviews, compare prices across marketplaces
