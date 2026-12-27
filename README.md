@@ -27,7 +27,7 @@ I build tools that let AI agents work with the services you already use: email, 
 
 ## Open source contributions
 
-I contribute to [SimplePie](https://github.com/simplepie/simplepie/pulls?q=is%3Apr+author%3Ajgalea+is%3Amerged), the PHP feed parser that ships with WordPress. I've also had changes merged into [Backrest](https://github.com/garethgeorge/backrest/pulls?q=is%3Apr+author%3Ajgalea+is%3Amerged), [Flipper Zero Unleashed](https://github.com/DarkFlippers/unleashed-firmware/pull/1228) and [Twist's MCP server](https://github.com/todoist/twist-ai/pulls?q=is%3Apr+author%3Ajgalea+is%3Amerged).
+I contribute to [SimplePie](https://github.com/simplepie/simplepie/pulls?q=is%3Apr+author%3Ajgalea+is%3Amerged), the PHP feed parser that ships with WordPress.
 
 ## Latest posts
 
