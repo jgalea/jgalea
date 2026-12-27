@@ -58,7 +58,7 @@ My open source projects, grouped by what you'd use it for.
 
 ## Family days out & games
 
-- [kidsout](https://github.com/jgalea/kidsout): what's on for kids around Lisbon, from Óbidos to Setúbal
+- [kidsout](https://github.com/jgalea/kidsout): what's on for kids around Lisbon and Cascais
 - [pwk](https://github.com/jgalea/pwk): kid-friendly places and events across Portugal, sorted by distance
 - [games](https://github.com/jgalea/games): local multiplayer browser games for PlayStation controllers
 
