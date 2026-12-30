@@ -32,11 +32,11 @@ I contribute to [SimplePie](https://github.com/simplepie/simplepie/pulls?q=is%3A
 ## Latest posts
 
 <!-- BLOG-POST-LIST:START -->
+- [Provably Fair Verifier: Check Dice, Limbo, Mines, Keno, Plinko and Wheel Bets](https://jeangalea.com/provably-fair-verifier/)
 - [Tailscale for AI Work: Decide What Your Agents Can Reach](https://jeangalea.com/tailscale-ai-agents/)
 - [Git vs GitHub: What Actually Goes Up When You Push](https://jeangalea.com/git-vs-github-push/)
 - [When Building Gets Cheap, Spotting Is the Skill That’s Left](https://jeangalea.com/spotting-business-opportunities/)
 - [Is Portugal’s Housing Market a Bubble? What the 2026 Data Shows](https://jeangalea.com/portugal-housing-bubble-2026/)
-- [Home Electrical Wiring in Europe: Books, Local Rules and a YouTube Playlist](https://jeangalea.com/home-electrical-wiring-europe/)
 <!-- BLOG-POST-LIST:END -->
 
 [jeangalea.com](https://jeangalea.com) · [LinkedIn](https://www.linkedin.com/in/jeangalea/) · [X](https://x.com/jeangalea)
