@@ -1,6 +1,6 @@
 # Jean Galea
 
-I build tools that let AI agents work with the services you already use: email, WhatsApp, supermarkets, brokers. I spent a decade building on WordPress, and I now run [AgentVania](https://agentvania.com), where I build agents for businesses.
+I build tools that let AI agents work with the services you already use: email, WhatsApp, supermarkets, brokers. I spent two decades building on WordPress, and I now run [AgentVania](https://agentvania.com), where I build agents for businesses.
 
 ## MCP servers
 
